@@ -2,9 +2,21 @@
 
 A recreation of the Apple App Store card expand/collapse animation using React Native and the [React Native Screen Transitions](https://github.com/eds2002/react-native-screen-transitions) package.
 
+
+
+
+
 ## Demo
 
-<!-- Add your demo videos/GIFs here -->
+
+<div align="center">
+   <table>
+     <tr>
+       <td><video src="https://github.com/user-attachments/assets/bb7f0f58-b485-47a1-babf-c9860a664919" /></td>
+       <td><video src="https://github.com/user-attachments/assets/af5696b4-cbef-4362-8ebb-ff4ae204d99b" /></td>
+     </tr>
+   </table>
+</div>
 
 ## Getting Started
 
